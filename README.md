@@ -96,7 +96,7 @@ Tooling      Git  ·  Android Studio  ·  Logic / Signal Analysis
 <br/><br/>
 
 <!--RECENT_REPO:START-->
-🛠️ Most recently pushed to <a href="https://github.com/WillyBilly06/ESP32-S31-CSBAura"><b>ESP32-S31-CSBAura</b></a> on <b>2026-11-25</b><br/>
+🛠️ Most recently pushed to <a href="https://github.com/WillyBilly06/ESP32-S31-CSBAura"><b>ESP32-S31-CSBAura</b></a> on <b>2026-12-02</b><br/>
 <i>ESP32-S31 as a JBL Xtreme 5: Auracast broadcast master that JBL speakers join natively, A2DP sink, JBL One (V5) control</i><br/>
 <code>C</code>
 <!--RECENT_REPO:END-->
