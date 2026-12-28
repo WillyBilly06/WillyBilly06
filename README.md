@@ -96,8 +96,8 @@ Tooling      Git  ·  Android Studio  ·  Logic / Signal Analysis
 <br/><br/>
 
 <!--RECENT_REPO:START-->
-🛠️ Most recently pushed to <a href="https://github.com/WillyBilly06/ESP32-A2DP-SINK-WITH-CODECS-UPDATED"><b>ESP32-A2DP-SINK-WITH-CODECS-UPDATED</b></a> on <b>2026-12-10</b><br/>
-<i>ESP32 Bluetooth A2DP Sink with LDAC, aptX, aptX-HD, AAC codec support.</i><br/>
+🛠️ Most recently pushed to <a href="https://github.com/WillyBilly06/LHDC-V5-Encoder"><b>LHDC-V5-Encoder</b></a> on <b>2026-12-28</b><br/>
+<i>Portable C99 LHDC V5 (lossy) Bluetooth audio encoder for embedded devices - ESP32, Arduino, ARM Cortex-M, RISC-V. No OS dependencies, no malloc required.</i><br/>
 <code>C</code>
 <!--RECENT_REPO:END-->
 
